@@ -16,7 +16,7 @@
             //RECEBI 10 DOCUMENTOS
 
             Console.WriteLine("3. RECEBI 10 DOCUMENTOS");
-            int documentos = 10; 
+            int documentos = 3; 
             int contador = 0;
 
             //REPETIDOR -- FOR, WHILE E DO WHILE
@@ -32,6 +32,36 @@
                 //contador++ = contador + 1
 
             }//fim do while
+
+            //ACABARAM OS DOCUMENTOS
+           Console.WriteLine(" JÁ NÃO TEM DOCUMENTOS");
+           Console.WriteLine(" AINDA TEM ATIVIDADE");
+
+           //variavel do tipo booleana
+           //== comparação ; = atribuição
+
+            bool temAtividade = false; // podem mudar para false
+        
+
+            if (temAtividade == true)
+            {
+                Console.WriteLine("SIM TEM ATIVIDADE");     
+            }
+            else
+            {
+                Console.WriteLine("NÃO TEM ATIVIDADE");
+            }
+
+            // bloco do fim
+
+            Console.WriteLine("6. FIM");    
+
+
+            Console.WriteLine("\n ****FIM DO PROGRAMA****");
+
+
+
+
                         
         }// metodo Main
 

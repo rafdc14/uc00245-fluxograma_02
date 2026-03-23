@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("fluxograma02")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2c831217d664d9a8085de52292a473698faea3fe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f28d43f960918ae8d365aec94ea41bb211818b38")]
 [assembly: System.Reflection.AssemblyProductAttribute("fluxograma02")]
 [assembly: System.Reflection.AssemblyTitleAttribute("fluxograma02")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
